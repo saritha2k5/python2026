@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.5.1 (Python 3.12.10 on win32)" generated="2026-11-26T11:46:34.455445" rpa="false" schemaversion="5">
+<suite id="s1" name="T1" source="C:\Saritha\Saritha\2026\PythonPro\Automation\simulator\tests\t1.robot">
+<test id="s1-t1" name="Test Get All Equipment" line="9">
+<kw name="Log To Console" owner="BuiltIn">
+<arg>Test1 Started</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2026-11-26T11:46:34.580603" elapsed="0.001003"/>
+</kw>
+<kw name="GET" owner="RequestsLibrary">
+<msg time="2026-11-26T11:46:34.677225" level="INFO">GET Request : url=http://127.0.0.1:5001/api/equipment 
+ path_url=/api/equipment 
+ headers={'User-Agent': 'python-requests/2.34.2', 'Accept-Encoding': 'gzip, deflate', 'Accept': '*/*', 'Connection': 'keep-alive'} 
+ body=None 
+ </msg>
+<msg time="2026-11-26T11:46:34.677225" level="INFO">GET Response : url=http://127.0.0.1:5001/api/equipment 
+ status=200, reason=OK 
+ headers={'Server': 'Werkzeug/3.1.9 Python/3.12.10', 'Date': 'Thu, 26 Nov 2026 06:16:34 GMT', 'Content-Type': 'application/json', 'Content-Length': '228', 'Connection': 'close'} 
+ body=[{"id":101,"name":"Flight Control Unit","status":"Operational","type":"FCU"},{"id":102,"name":"Navigation System","status":"Operational","type":"NS"},{"id":103,"name":"Communications System","status":"Operational","type":"CS"}]
+ 
+ </msg>
+<arg>${BASE_URL}/api/equipment</arg>
+<arg>expected_status=200</arg>
+<doc>Sends a GET request.</doc>
+<status status="PASS" start="2026-11-26T11:46:34.581606" elapsed="0.095619"/>
+</kw>
+<status status="PASS" start="2026-11-26T11:46:34.579603" elapsed="0.097622"/>
+</test>
+<test id="s1-t2" name="Test Get Equipment By ID 101" line="14">
+<kw name="Log To Console" owner="BuiltIn">
+<arg>Test2 Started</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2026-11-26T11:46:34.678326" elapsed="0.000999"/>
+</kw>
+<kw name="GET" owner="RequestsLibrary">
+<msg time="2026-11-26T11:46:34.686286" level="INFO">GET Request : url=http://127.0.0.1:5001/api/equipment/101 
+ path_url=/api/equipment/101 
+ headers={'User-Agent': 'python-requests/2.34.2', 'Accept-Encoding': 'gzip, deflate', 'Accept': '*/*', 'Connection': 'keep-alive'} 
+ body=None 
+ </msg>
+<msg time="2026-11-26T11:46:34.686286" level="INFO">GET Response : url=http://127.0.0.1:5001/api/equipment/101 
+ status=200, reason=OK 
+ headers={'Server': 'Werkzeug/3.1.9 Python/3.12.10', 'Date': 'Thu, 26 Nov 2026 06:16:34 GMT', 'Content-Type': 'application/json', 'Content-Length': '76', 'Connection': 'close'} 
+ body={"id":101,"name":"Flight Control Unit","status":"Operational","type":"FCU"}
+ 
+ </msg>
+<arg>${BASE_URL}/api/equipment/101</arg>
+<arg>expected_status=200</arg>
+<doc>Sends a GET request.</doc>
+<status status="PASS" start="2026-11-26T11:46:34.679325" elapsed="0.007959"/>
+</kw>
+<status status="PASS" start="2026-11-26T11:46:34.678326" elapsed="0.008958"/>
+</test>
+<status status="PASS" start="2026-11-26T11:46:34.457444" elapsed="0.230841"/>
+</suite>
+<statistics>
+<total>
+<stat pass="2" fail="0" skip="0">All Tests</stat>
+</total>
+<tag>
+</tag>
+<suite>
+<stat name="T1" id="s1" pass="2" fail="0" skip="0">T1</stat>
+</suite>
+</statistics>
+<errors>
+</errors>
+</robot>

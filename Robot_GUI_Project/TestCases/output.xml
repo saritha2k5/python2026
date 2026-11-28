@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.5.1 (Python 3.12.10 on win32)" generated="2026-11-28T10:48:03.976257" rpa="false" schemaversion="5">
+<suite id="s1" name="Login" source="C:\Saritha\Saritha\2026\PythonPro\Robot_GUI_Project\TestCases\login.robot">
+<test id="s1-t1" name="Verify Login Functionality" line="9">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2026-11-28T10:48:04.445573" level="INFO">Opening browser 'Edge' to base url 'https://www.amazon.in/'.</msg>
+<arg>${url}</arg>
+<arg>${browser}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2026-11-28T10:48:04.445573" elapsed="2.329732"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" start="2026-11-28T10:48:06.782129" elapsed="0.043648"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2026-11-28T10:48:16.827599" level="INFO">Slept 10 seconds.</msg>
+<arg>10s</arg>
+<doc>Pauses execution for the given time.</doc>
+<status status="PASS" start="2026-11-28T10:48:06.826777" elapsed="10.000822"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-11-28T10:48:16.829762" level="INFO">Typing text 'iphone 18 pro' into text field 'id=twotabsearchtextbox'.</msg>
+<arg>id=twotabsearchtextbox</arg>
+<arg>iphone 18 pro</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-11-28T10:48:16.827599" elapsed="0.282457"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-11-28T10:48:17.111713" level="INFO">Clicking element 'id=nav-search-submit-button'.</msg>
+<arg>id=nav-search-submit-button</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-11-28T10:48:17.111210" elapsed="6.286287"/>
+</kw>
+<status status="PASS" start="2026-11-28T10:48:04.445573" elapsed="18.953048"/>
+</test>
+<status status="PASS" start="2026-11-28T10:48:03.987866" elapsed="19.413174"/>
+</suite>
+<statistics>
+<total>
+<stat pass="1" fail="0" skip="0">All Tests</stat>
+</total>
+<tag>
+</tag>
+<suite>
+<stat name="Login" id="s1" pass="1" fail="0" skip="0">Login</stat>
+</suite>
+</statistics>
+<errors>
+</errors>
+</robot>
