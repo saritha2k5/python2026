@@ -22,7 +22,7 @@ pipline{
         start "FlaskApp" /B python app.py
         '''
       }
-    }
+    
     }
     statge('Execute API Test'){
       steps { 
@@ -34,7 +34,7 @@ pipline{
     }
   }
 }
-}        
+   
     
            
           
