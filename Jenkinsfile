@@ -16,19 +16,19 @@ pipline{
       }
     }
     stage('Start Flask Application'){
-      steps{
+      steps{ dir('Automation/simulator'){
         bat 'start "FlaskApp" /B python app.py'
       }
     }
-
+    }
     statge('Execute API Test'){
-      steps {
+      steps { dir('ROBOT_API_Project/tests'){`
         bat 'python -m robot test_2.robot'
       }
     }
   }
 }
-        
+}        
     
            
           
