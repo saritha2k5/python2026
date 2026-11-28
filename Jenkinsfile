@@ -22,7 +22,7 @@ pipline{
     }
     }
     statge('Execute API Test'){
-      steps { dir('ROBOT_API_Project/tests'){`
+      steps { dir('Robot_API_Project/tests'){`
         bat 'python -m robot test_2.robot'
       }
     }
